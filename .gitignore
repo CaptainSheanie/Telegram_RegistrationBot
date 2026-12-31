@@ -1,0 +1,5 @@
+.env
+bot_data.json
+*_data.json
+*.log
+__pycache__/
